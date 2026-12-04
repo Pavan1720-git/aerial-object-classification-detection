@@ -1,0 +1,100 @@
+{
+  "total_classification_images": 3319,
+  "split_counts": {
+    "train": {
+      "bird": 1414,
+      "drone": 1248
+    },
+    "valid": {
+      "bird": 217,
+      "drone": 225
+    },
+    "test": {
+      "bird": 121,
+      "drone": 94
+    }
+  },
+  "train_imbalance_ratio": 1.133,
+  "corrupted_files_count": 0,
+  "corrupted_files": [],
+  "image_dimensions": {
+    "unique_widths": [
+      416
+    ],
+    "unique_heights": [
+      416
+    ],
+    "min_width": 416,
+    "max_width": 416,
+    "min_height": 416,
+    "max_height": 416,
+    "mean_file_size_kb": 23.54
+  },
+  "channel_stats_train": {
+    "bird": {
+      "mean_rgb": [
+        0.4832,
+        0.4944,
+        0.4507
+      ],
+      "std_rgb": [
+        0.16,
+        0.1439,
+        0.173
+      ]
+    },
+    "drone": {
+      "mean_rgb": [
+        0.6382,
+        0.6554,
+        0.6329
+      ],
+      "std_rgb": [
+        0.2173,
+        0.2014,
+        0.2443
+      ]
+    }
+  },
+  "yolo_detection_stats": {
+    "train": {
+      "images": 2728,
+      "labels": 2728,
+      "empty_labels": 66,
+      "total_boxes": 3923,
+      "class_boxes": {
+        "bird": 2566,
+        "drone": 1357
+      },
+      "avg_boxes_per_image": 1.438,
+      "mean_box_area_ratio": 0.2029,
+      "median_box_area_ratio": 0.1127
+    },
+    "valid": {
+      "images": 448,
+      "labels": 448,
+      "empty_labels": 6,
+      "total_boxes": 663,
+      "class_boxes": {
+        "bird": 414,
+        "drone": 249
+      },
+      "avg_boxes_per_image": 1.48,
+      "mean_box_area_ratio": 0.2122,
+      "median_box_area_ratio": 0.1219
+    },
+    "test": {
+      "images": 224,
+      "labels": 224,
+      "empty_labels": 9,
+      "total_boxes": 273,
+      "class_boxes": {
+        "bird": 177,
+        "drone": 96
+      },
+      "avg_boxes_per_image": 1.219,
+      "mean_box_area_ratio": 0.2363,
+      "median_box_area_ratio": 0.1721
+    }
+  }
+}

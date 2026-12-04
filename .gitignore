@@ -1,0 +1,19 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets & large weights (download or train via scripts)
+data/
+*.pt
+models/*.pt
+results/yolo_runs/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/

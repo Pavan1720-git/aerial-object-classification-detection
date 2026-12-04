@@ -1,0 +1,7 @@
+{
+  "best_model_key": "mobilenetv2",
+  "display_name": "MobileNetV2",
+  "test_accuracy": 0.9953,
+  "test_f1_macro": 0.9953,
+  "test_roc_auc": 0.9993
+}
